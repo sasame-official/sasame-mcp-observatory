@@ -1,6 +1,6 @@
 # Experimental & General — Observed MCP-Ready
 
-174 externally-audited, signed, time-limited Observed MCP-Ready servers. Observed = measured from outside (owner not confirmed).
+173 externally-audited, signed, time-limited Observed MCP-Ready servers. Observed = measured from outside (owner not confirmed).
 
 | Server | Grade | Level | Endpoint | Cert | Strength |
 |---|---|---|---|---|---|
@@ -80,7 +80,6 @@
 | [com.getcaboo/caboo](https://live-vps.sasame.online/directory/getcaboo-com-mcp.html) | B | observed | `https://getcaboo.com/mcp` | — | completes the MCP handshake |
 | [com.giveradar/charity-registry](https://live-vps.sasame.online/directory/giveradar-com-mcp.html) | B | observed | `https://giveradar.com/mcp/` | — | completes the MCP handshake |
 | [com.govbase/govbase](https://live-vps.sasame.online/directory/api-govbase-com-mcp.html) | B | observed | `https://api.govbase.com/mcp` | — | completes the MCP handshake |
-| [com.hauntapi/haunt](https://live-vps.sasame.online/directory/hauntapi-com-mcp-server.html) | B | observed | `https://hauntapi.com/mcp/server` | — | returns real content |
 | [com.joinplexa/plexa](https://live-vps.sasame.online/directory/api-joinplexa-com-mcp.html) | B | observed | `https://api.joinplexa.com/mcp/` | — | returns real content |
 | [com.lodikidsactivities/lodi-kids-activities](https://live-vps.sasame.online/directory/lodikidsactivities-com-api-mcp.html) | B | observed | `https://lodikidsactivities.com/api/mcp` | — | returns real content |
 | [com.mathieuberthet/mb-mastering](https://live-vps.sasame.online/directory/mcp-mathieuberthet-com.html) | B | observed | `https://mcp.mathieuberthet.com/` | — | returns real content |
