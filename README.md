@@ -54,7 +54,7 @@ Then re-run the audit against the subject and recompute each `evidence_sha256`.
 
 ## Corrections and historical participation
 
-Historical claim, audit, contribution, and discussion records are retained for transparency. Do not treat them as currently staffed services. For a correction or removal request, use the repository's [Issues](https://github.com/shigeki7777/sasame-mcp-observatory/issues) and include only public information. See [DELIST.md](DELIST.md) for historical methodology and procedure.
+Historical claim, audit, contribution, and discussion records are retained for transparency. Do not treat them as currently staffed services. For a correction or removal request, use the repository's [Issues](https://github.com/sasame-official/sasame-mcp-observatory/issues) and include only public information. See [DELIST.md](DELIST.md) for historical methodology and procedure.
 
 ## Honesty
 

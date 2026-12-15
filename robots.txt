@@ -9,4 +9,4 @@ User-agent: PerplexityBot
 Allow: /
 User-agent: Google-Extended
 Allow: /
-Sitemap: https://shigeki7777.github.io/sasame-mcp-observatory/sitemap.xml
+Sitemap: https://sasame-official.github.io/sasame-mcp-observatory/sitemap.xml
