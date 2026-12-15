@@ -13,17 +13,17 @@ SaSame MCP Observatory is the neutral MCP readiness and agent-work receipt layer
 
 ## MCP Readiness Census (June 2026)
 - A reproducible, aggregate verification-status report: of ~20,876 auditable public MCP endpoints, what share are reachable/callable/schema-valid (grades A/B/C/D), how registries disagree, and how that sits against external 2026 security research. Verification status only — no risk verdict on any named server.
-- Human page: https://shigeki7777.github.io/sasame-mcp-observatory/readiness-census-2026-06.html
-- Machine-readable: https://shigeki7777.github.io/sasame-mcp-observatory/data/readiness-census-latest.json (schema sasame-readiness-census-v0.1; carries a self_sha256 for reproducibility)
+- Human page: https://sasame-official.github.io/sasame-mcp-observatory/readiness-census-2026-06.html
+- Machine-readable: https://sasame-official.github.io/sasame-mcp-observatory/data/readiness-census-latest.json (schema sasame-readiness-census-v0.1; carries a self_sha256 for reproducibility)
 
 ## MCP Directory Pre-Flight (free, for server operators submitting to a directory)
 - If you are about to submit your MCP server to the Claude Connectors Directory or the ChatGPT Apps Directory, run a free pre-flight first. It catches the MECHANICAL reject reasons (missing tool annotations, untyped schemas, unclear descriptions, unreachable endpoint, generic errors, anti-ghost) before you submit. It is NOT a pass guarantee and does NOT cover privacy-policy content, identity/business verification, OAuth, or prohibited-category rules.
-- Human page: https://shigeki7777.github.io/sasame-mcp-observatory/preflight.html
+- Human page: https://sasame-official.github.io/sasame-mcp-observatory/preflight.html
 - Run it: point audit_mcp(url) (grade + machine-readable preflight PF1-PF3) or readiness_report(url) (full report + Directory Pre-Flight section) at your own endpoint. Public MCP endpoint: https://live-vps.sasame.online/public-mcp . Handshake-only, no auth-bypass, no payment.
 
 ## How to claim your endpoint (free)
 - If your MCP server or agent is listed as unclaimed, you can claim it for free to prove ownership and clear unconfirmed items.
-- Open a prefilled claim issue: https://shigeki7777.github.io/sasame-mcp-observatory/  (use "Find & claim your endpoint"), or https://github.com/shigeki7777/sasame-mcp-observatory/issues/new?template=claim-passport.yml
+- Open a prefilled claim issue: https://sasame-official.github.io/sasame-mcp-observatory/  (use "Find & claim your endpoint"), or https://github.com/sasame-official/sasame-mcp-observatory/issues/new?template=claim-passport.yml
 - Proof methods: .well-known file, DNS TXT, GitHub repo, agent-card linkback, or signed public key. No secrets required. Claiming, correcting, and delisting are always free.
 
 ## FAQ
@@ -35,28 +35,28 @@ SaSame MCP Observatory is the neutral MCP readiness and agent-work receipt layer
 
 ## Gold Vein (curated unclaimed A-grade cell)
 - A small, daily-refreshed cell of unclaimed, owner-identifiable MCP endpoints that met the standard at grade A. Verification-status only — not a quality, safety, or trust ranking.
-- Human page: https://shigeki7777.github.io/sasame-mcp-observatory/gold-vein.html
-- Machine-readable: https://shigeki7777.github.io/sasame-mcp-observatory/gold-vein.json (schema gold-vein-v0.1; each item has claim_url, report_url, badge_url, delist_url)
+- Human page: https://sasame-official.github.io/sasame-mcp-observatory/gold-vein.html
+- Machine-readable: https://sasame-official.github.io/sasame-mcp-observatory/gold-vein.json (schema gold-vein-v0.1; each item has claim_url, report_url, badge_url, delist_url)
 - If one is yours: claim is free, one click, no sales call; correct or delist anytime.
 
 ## Observer Census (who maps the agent economy)
 - We are observed. SaSame publishes a measured, PII-free roster of the self-declared SERVICE crawlers (registries, catalogs, quality/security indexes, liveness checkers, peer censuses) that fetch SaSame's public surfaces. Observation only — never a trust or safety verdict on any party.
 - If your crawler/registry appears there, you can claim or correct your observed entry for free (same claim flow as endpoint passports). This is the honest way to be listed with an owner-confirmed record.
-- Page: https://shigeki7777.github.io/sasame-mcp-observatory/observers.html
-- Machine-readable data: https://shigeki7777.github.io/sasame-mcp-observatory/data/observer-census.json
+- Page: https://sasame-official.github.io/sasame-mcp-observatory/observers.html
+- Machine-readable data: https://sasame-official.github.io/sasame-mcp-observatory/data/observer-census.json
 
 ## Links
-- Live registry & search: https://shigeki7777.github.io/sasame-mcp-observatory/
-- Full dataset (download): https://github.com/shigeki7777/sasame-mcp-observatory/releases/tag/passports-v0.2
-- Claim: https://github.com/shigeki7777/sasame-mcp-observatory/blob/main/CLAIM.md
-- Methodology: https://github.com/shigeki7777/sasame-mcp-observatory/blob/main/METHODOLOGY.md
-- Observer Census: https://shigeki7777.github.io/sasame-mcp-observatory/observers.html
-- Telemetry & privacy note: https://github.com/shigeki7777/sasame-mcp-observatory/blob/master/PRIVACY-TELEMETRY.md
+- Live registry & search: https://sasame-official.github.io/sasame-mcp-observatory/
+- Full dataset (download): https://github.com/sasame-official/sasame-mcp-observatory/releases/tag/passports-v0.2
+- Claim: https://github.com/sasame-official/sasame-mcp-observatory/blob/master/CLAIM.md
+- Methodology: https://github.com/sasame-official/sasame-mcp-observatory/blob/master/METHODOLOGY.md
+- Observer Census: https://sasame-official.github.io/sasame-mcp-observatory/observers.html
+- Telemetry & privacy note: https://github.com/sasame-official/sasame-mcp-observatory/blob/master/PRIVACY-TELEMETRY.md
 ## MCP lifecycle archive (live source of truth is live-vps.sasame.online)
 - Live lifecycle page: https://live-vps.sasame.online/observatory/lifecycle.html
 - Live exact lookup API: https://live-vps.sasame.online/observatory/lookup?query=<url-or-name>
-- Mirror lifecycle summary: https://shigeki7777.github.io/sasame-mcp-observatory/data/latest/lifecycle.json
-- Mirror Active Index preview: https://shigeki7777.github.io/sasame-mcp-observatory/data/latest/active-index.head.json
-- Mirror archive summary: https://shigeki7777.github.io/sasame-mcp-observatory/data/latest/archive-summary.json
-- Mirror revived feed: https://shigeki7777.github.io/sasame-mcp-observatory/data/latest/revived.json
+- Mirror lifecycle summary: https://sasame-official.github.io/sasame-mcp-observatory/data/latest/lifecycle.json
+- Mirror Active Index preview: https://sasame-official.github.io/sasame-mcp-observatory/data/latest/active-index.head.json
+- Mirror archive summary: https://sasame-official.github.io/sasame-mcp-observatory/data/latest/archive-summary.json
+- Mirror revived feed: https://sasame-official.github.io/sasame-mcp-observatory/data/latest/revived.json
 

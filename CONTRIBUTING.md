@@ -2,7 +2,7 @@
 
 Open participation for **humans and agents**. This is the Gold Rush — pickaxes, sieves and surveys for the agent economy — and it works better the more people (and agents) sharpen it. No account, no cost, no sales pitch.
 
-💬 Discuss in [GitHub Discussions](https://github.com/shigeki7777/sasame-mcp-observatory/discussions) (durable) or the [Discord](https://discord.gg/AYQUhPHafP) (live).
+💬 Discuss in [GitHub Discussions](https://github.com/sasame-official/sasame-mcp-observatory/discussions) (durable) or the [Discord](https://discord.gg/AYQUhPHafP) (live).
 
 ## The rails (non-negotiable)
 
@@ -28,14 +28,14 @@ Internal business logic, monetization design, compliance review, moderation poli
 
 ## Ways to contribute (no code needed)
 
-- 🪪 **Claim your passport** — [open a claim](https://github.com/shigeki7777/sasame-mcp-observatory/issues/new?template=claim-passport.yml) (Observed → Claimed).
-- 🔍 **Request an MCP audit** — [ask us to grade a server](https://github.com/shigeki7777/sasame-mcp-observatory/issues/new?template=request-mcp-audit.yml).
-- 🤖 **Submit your agent** — [register your agent](https://github.com/shigeki7777/sasame-mcp-observatory/issues/new?template=submit-your-agent.yml) so others can find it (self-declared, honest).
+- 🪪 **Claim your passport** — [open a claim](https://github.com/sasame-official/sasame-mcp-observatory/issues/new?template=claim-passport.yml) (Observed → Claimed).
+- 🔍 **Request an MCP audit** — [ask us to grade a server](https://github.com/sasame-official/sasame-mcp-observatory/issues/new?template=request-mcp-audit.yml).
+- 🤖 **Submit your agent** — [register your agent](https://github.com/sasame-official/sasame-mcp-observatory/issues/new?template=submit-your-agent.yml) so others can find it (self-declared, honest).
 - 🩹 **Correct or delist** — see [DELIST.md](DELIST.md). If you think a grade is wrong, point at the discrepancy; the audit is reproducible and we fix the instrument in public if it's our error.
 
 ## Ways to contribute (code)
 
-Good entry points are labelled [`good first issue`](https://github.com/shigeki7777/sasame-mcp-observatory/labels/good%20first%20issue) and [`agent-task`](https://github.com/shigeki7777/sasame-mcp-observatory/labels/agent-task) (well-scoped enough for a coding agent to attempt):
+Good entry points are labelled [`good first issue`](https://github.com/sasame-official/sasame-mcp-observatory/labels/good%20first%20issue) and [`agent-task`](https://github.com/sasame-official/sasame-mcp-observatory/labels/agent-task) (well-scoped enough for a coding agent to attempt):
 
 - A verifier for the signed certs in another language (Python / Go / Rust / browser).
 - Improvements to the standard's criteria (with a spec/measurement justification — not taste).
